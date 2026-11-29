@@ -20,7 +20,7 @@ function trackCardAction(key, label){
 const sheets = {
   "phone-office": {actions:[["전화하기","tel:0313429354"],["연락처 저장", VCARD]]},
   "phone-mobile": {actions:[["전화하기","tel:01063419354"],["문자 보내기","sms:01063419354"],["연락처 저장", VCARD]]},
-  "kakao": {actions:[["카카오 상담 시작", KAKAO_CHAT_URL],["연락처 저장", VCARD]]},
+  "kakao": {actions:[["카카오 상담 시작", KAKAO_CHAT_URL],["이음챗 열기", "https://netax.kr/chat/"],["연락처 저장", VCARD]]}, // [2026.11.30] 이음챗(홈페이지 고객 대화방) 한 줄 더함 — 카카오 단추는 그대로
   "fax": {actions:[["번호 복사", () => copyText("0508-118-0935")],["연락처 저장", VCARD]]},
   "email": {actions:[["이메일 보내기","mailto:tax@netax.kr"],["연락처 저장", VCARD]]},
   "address": {actions:[["네이버지도 열기","https://map.naver.com/p/search/안양시%20동안구%20시민대로%20273%20효성인텔리안%20215호"],["연락처 저장", VCARD]]},
