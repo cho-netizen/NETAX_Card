@@ -101,7 +101,7 @@ h1{margin:5px 0 0;color:var(--deep);font-size:26.4px;line-height:1.1;font-weight
 .row b{color:var(--gold-dark);font-size:15.6px;font-weight:900;text-align:center}
 .row span{display:block;text-align:left;justify-self:start;color:var(--button-text);font-size:15.25px;line-height:1.15;font-weight:850;letter-spacing:-.02em}
 .row .readable{letter-spacing:.015em}
-.row .kakao,.row .email,.row .url{font-weight:900;letter-spacing:.035em}
+.row .email{font-weight:900;letter-spacing:.035em}
 .row .email,.row .url{letter-spacing:.045em}
 .row i{justify-self:end;width:22px;color:var(--navy);font-size:22px;font-weight:900;font-style:normal;line-height:1;text-align:right}
 .row.address{min-height:40px}

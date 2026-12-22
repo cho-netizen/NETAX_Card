@@ -6,10 +6,8 @@ function trackCardAction(key, label){
   let eventName = "card_other";
   if (label.includes("전화")) eventName = "click_phone";
   else if (label.includes("문자")) eventName = "click_sms";
-  else if (label.includes("카카오")) eventName = "click_kakao";
   else if (label.includes("이메일")) eventName = "click_email";
   else if (label.includes("지도")) eventName = "click_map";
-  else if (label.includes("홈페이지")) eventName = "click_home";
   else if (label.includes("연락처 저장")) eventName = "click_vcard";
   else if (label.includes("복사")) eventName = "click_fax_copy";
   gtag('event', eventName, { event_category:'engagement', event_label:`${key}:${label}` });
