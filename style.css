@@ -208,3 +208,39 @@ h1{margin:5px 0 0;color:var(--deep);font-size:26.4px;line-height:1.1;font-weight
   .sheet{background:#272831}
   .sheet-actions a,.sheet-actions button,.sheet-cancel{background:#f7f7f8;color:#0d1b3d}
 }
+
+/* v4.0 (2026-12-22) — 상담 의뢰 단추·종이명함 줄·종이명함 보기·Verdana 숫자·흉상 */
+.cta{display:flex;flex-direction:column;align-items:center;gap:2px;margin:6px auto 12px;width:86%;padding:12px 10px;border-radius:14px;background:#1f2a44;color:#f3d48a;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.18)}
+.cta:active{transform:translate(1px,1px)}
+.cta-t{font-weight:800;font-size:18px;letter-spacing:.02em}
+.cta-u{font-size:14px;color:#fff;opacity:.95}
+.row .number .hy{display:inline}
+.row.paperrow{background:#1f2a44;border:1.5px solid #c9a24a;box-shadow:0 3px 8px rgba(13,27,61,.25)}
+.row.paperrow b,.row.paperrow span,.row.paperrow i{color:#f1d58a}
+.row.paperrow span{justify-self:center;letter-spacing:.6em;margin-right:-.6em;transform:translateX(-12px)}
+.pv{position:fixed;inset:0;background:rgba(10,15,30,.92);display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;z-index:1000}
+.pv.on{display:flex}
+.pn{color:#fff;font-size:13px}
+.pb{display:flex;gap:10px}
+.pb button,.pb a{padding:10px 16px;border-radius:12px;border:0;font:inherit;font-weight:800;font-size:15px;text-decoration:none;display:inline-block;cursor:pointer}
+.pb .s{background:#f3d48a;color:#1f2a44}
+.pb .x{background:#3a4560;color:#fff}
+.ps{width:92vw;max-width:520px;display:flex;overflow-x:auto;scroll-snap-type:x mandatory}
+.ps img{flex:0 0 100%;width:100%;scroll-snap-align:center;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.4);background:#fff}
+@font-face{font-family:"NXV";src:url(assets/fonts/nxv-400.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"NXV";src:url(assets/fonts/nxv-700.ttf) format("truetype");font-weight:700;font-display:swap}
+.row .number,.row .email,.cta-u{font-family:Verdana,"NXV",sans-serif}
+.row .number{font-weight:400;letter-spacing:.1em;display:inline-block;transform:scaleX(1.08);transform-origin:left center}
+.row .number .hy{margin:0 .26em}
+.row .email{font-weight:700;letter-spacing:.12em;display:inline-block;transform:scaleX(1.08);transform-origin:left center}
+.cta-u{font-weight:700;letter-spacing:.13em}
+.trust.tp{flex-direction:row;align-items:center;justify-content:center;gap:16px}
+.trust.tp .pic{height:96px;width:auto;display:block}
+.trust.tp .tt{display:flex;flex-direction:column;justify-content:center}
+@media(max-width:360px){.row .number{letter-spacing:.07em}.row .email{letter-spacing:.09em}}
+@media(max-height:760px){.trust.tp .pic{height:84px}}
+@media(max-height:700px){.trust.tp .pic{height:74px}}
+@media (prefers-color-scheme: dark){
+  .trust.tp .pic{background:#fff;border-radius:10px;padding:2px 4px 0}
+  .cta{box-shadow:0 0 0 1px rgba(200,162,68,.35)}
+}

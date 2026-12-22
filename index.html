@@ -1,4 +1,4 @@
-<!-- VERSION: NETAX eCard v3.3 -->
+<!-- VERSION: NETAX eCard v4.0 (2026-12-22) -->
 <!doctype html>
 <html lang="ko">
 <head>
@@ -25,7 +25,7 @@
 
   <link rel="icon" href="assets/icon/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/icon/apple-touch-icon-dark.png">
-  <link rel="stylesheet" href="style.css?v=32">
+  <link rel="stylesheet" href="style.css?v=40">
 </head>
 <body>
   <main class="ecard">
@@ -43,14 +43,15 @@
     <div class="divider" aria-hidden="true"></div>
     <div class="flex-spacer" aria-hidden="true"></div>
 
+    <a class="cta" href="https://netax.kr" target="_blank" rel="noopener" id="ctaHome" aria-label="상담 의뢰와 고객 창구, netax.kr"><span class="cta-t">상담 의뢰 · 고객 창구</span><span class="cta-u">netax.kr</span></a>
+
     <section class="contact" aria-label="연락처">
-      <button class="row" type="button" data-sheet="phone-office" aria-label="사무실 전화, 031-342-9354"><b aria-hidden="true">T</b><span class="readable number">031-342-9354</span><i aria-hidden="true">›</i></button>
-      <button class="row" type="button" data-sheet="phone-mobile" aria-label="휴대전화, 010-6341-9354"><b aria-hidden="true">M</b><span class="readable number">010-6341-9354</span><i aria-hidden="true">›</i></button>
-      <button class="row" type="button" data-sheet="kakao" aria-label="카카오 상담"><b aria-hidden="true">K</b><span class="readable kakao">Kakao 상담</span><i aria-hidden="true">›</i></button>
-      <button class="row" type="button" data-sheet="fax" aria-label="팩스, 0508-118-0935"><b aria-hidden="true">F</b><span class="readable number">0508-118-0935</span><i aria-hidden="true">›</i></button>
+      <button class="row" type="button" data-sheet="phone-mobile" aria-label="휴대전화, 010-6341-9354"><b aria-hidden="true">M</b><span class="readable number">010<span class="hy">-</span>6341<span class="hy">-</span>9354</span><i aria-hidden="true">›</i></button>
+      <button class="row" type="button" data-sheet="phone-office" aria-label="사무실 전화, 031-342-9354"><b aria-hidden="true">T</b><span class="readable number">031<span class="hy">-</span>342<span class="hy">-</span>9354</span><i aria-hidden="true">›</i></button>
       <button class="row" type="button" data-sheet="email" aria-label="이메일, tax@netax.kr"><b aria-hidden="true">E</b><span class="readable email">tax@netax.kr</span><i aria-hidden="true">›</i></button>
       <button class="row address" type="button" data-sheet="address" aria-label="주소, 안양시 동안구 시민대로 273 효성인텔리안 215호"><b aria-hidden="true">A</b><span><span class="addr-line1">안양시 동안구 시민대로&nbsp;273</span><br><em>효성인텔리안 215호</em></span><i aria-hidden="true">›</i></button>
-      <button class="row" type="button" data-sheet="home" aria-label="홈페이지, netax.kr"><b aria-hidden="true">H</b><span class="readable url">netax.kr</span><i aria-hidden="true">›</i></button>
+      <button class="row" type="button" data-sheet="fax" aria-label="팩스, 0508-118-0935"><b aria-hidden="true">F</b><span class="readable number">0508<span class="hy">-</span>118<span class="hy">-</span>0935</span><i aria-hidden="true">›</i></button>
+      <button class="row paperrow" type="button" id="paperOpen" aria-label="종이명함 보기와 저장"><b aria-hidden="true"></b><span class="readable">종이명함</span><i aria-hidden="true">›</i></button>
     </section>
 
     <div class="flex-spacer" aria-hidden="true"></div>
@@ -67,18 +68,23 @@
     <div class="divider" aria-hidden="true"></div>
     <div class="flex-spacer" aria-hidden="true"></div>
 
-    <section class="trust" aria-label="경력">
-      <p class="main-career">국세청 37년 근무</p>
-      <p class="sub-career">- 세무조사 25년 -</p>
+    <section class="trust tp" aria-label="경력"><img class="pic" src="assets/bust.png" alt="조종호 세무사" width="162" height="250"><div class="tt">
+      <p class="main-career">국세청 경력 37년</p>
+      <p class="sub-career">세무조사관련 25년</p>
       <p class="office-career">동안양세무서장 역임</p>
-    </section>
+    </div></section>
   </main>
+  <div class="pv" id="pv" role="dialog" aria-modal="true" aria-label="종이명함">
+    <div class="pn" id="pn">앞면 1 / 2 — 옆으로 밀면 뒷면</div>
+    <div class="ps" id="ps"><img src="assets/card/card-front.jpg" alt="종이명함 앞면"><img src="assets/card/card-back.jpg" alt="종이명함 뒷면" loading="lazy"></div>
+    <div class="pb"><a class="s" id="psave" href="assets/card/card-front.jpg" download="이음세무컨설팅_조종호_명함_앞면.jpg">휴대폰에 저장</a><button class="s" type="button" id="pshare">보내기</button><button class="x" type="button" id="pclose">닫기</button></div>
+  </div>
   <div class="sheet-backdrop" id="sheetBackdrop" hidden>
     <div class="sheet" role="dialog" aria-modal="true" aria-label="동작 선택">
       <div class="sheet-actions" id="sheetActions"></div>
       <button class="sheet-cancel" type="button" id="sheetCancel">취소</button>
     </div>
   </div>
-  <script src="script.js?v=32"></script>
+  <script src="script.js?v=40"></script>
 </body>
 </html>
